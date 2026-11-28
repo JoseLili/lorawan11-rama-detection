@@ -36,7 +36,7 @@ Se trabaja **párrafo por párrafo** (acordado el 2026-11-27, a pedido del tesis
    - **Marcas previstas:** [abreviatura], [cursiva] y [cita] que va a necesitar.
    - **Trampas:** los errores que es fácil cometer en ese párrafo.
 2. **Borrador del tesista**, aunque sea en viñetas.
-3. **Revisión, ronda 1:** veredicto (si el párrafo contesta su pregunta) y la lista de **Errores**, cada uno con su ubicación (cita literal del borrador), la regla y una pista. **Sin redactar la corrección.** Aparte, **Estilo** (opcional, con la regla explicada).
+3. **Revisión, ronda 1:** veredicto (si el párrafo contesta su pregunta) y la lista de **Errores**, cada uno con: lo que escribió (cita literal), qué está mal y por qué (regla), el dato correcto con su fuente en el repo, un **ejemplo análogo** (✗/✓ con otro contenido y la misma estructura, para que se vea la forma sin darle su oración) y qué le toca escribir. **Sin redactar su corrección.** Aparte, **Estilo** (opcional, con la regla explicada).
 4. **Ronda 2:** el tesista corrige. Lo que siga mal se da ahora con el cambio exacto.
 5. **Texto completo** solo si el tesista lo pide o si hay bloqueo después de dos rondas; el tesista lo reescribe con sus palabras.
 
@@ -127,7 +127,7 @@ Revisiones con el tutor: al cerrar la fase 0, después de los caps. 4 y 5, despu
 | Fuente | Ozono horario (ppb) de la RAMA, publicado por el SIMAT en archivos anuales | Red real con datos públicos |
 | Periodo | Matriz horaria del 2020-01-01 al 2026-07-31, con los datos validados del SIMAT (`20RAMA.zip` … `26RAMA.zip`, SHA-256 en `docs/checksums_2020_2026.txt`). NERAD (Ens-Vb-R + filtro) se entrenó solo con 2020–2022; los años 2012–2019 solo entran en variantes y exámenes complementarios (`docs/resultados_rev22_seleccion_2022.md`) | Los periodos de cada etapa van en 5.3 |
 | Despliegue | **Corrección del 2026-11-27:** ago–sep 2026 **no** usa datos validados del SIMAT, sino datos **crudos de SINAICA (INECC)**, porque el SIMAT no había publicado el zip. Correspondencia comprobada en jun–jul 2026 contra el zip validado: 29 de 33 estaciones (faltan AJU, INN, MON y MPA), hora desplazada −1 h, correlación 0.9997, 73.9 % de lecturas idénticas, diferencia máxima 7 ppb (`docs/registro_previo_rev22_mas_anios.md`, addendum §8) | Declarar la fuente es parte del rigor; es una amenaza a la validez del despliegue |
-| Columnas | 33 estaciones, de ACO a XAL: la lista de estaciones con ozono de la referencia de 2025 (`docs/protocolo_lstm_v4_multianual.md`, §3.1) | Ver el motivo de las exclusiones abajo |
+| Columnas | 33 estaciones, de ACO a XAL. La «referencia de 2025» es la matriz de 8760 h × 33 estaciones de la etapa 1, armada con las estaciones que reportaron ozono en 2025 (`docs/protocolo_lstm_v4_multianual.md` §3.1; `docs/progreso.md`, J1). Los archivos 2020–2026 tienen 36 columnas de ozono | Ver el motivo de las exclusiones abajo |
 | Exclusiones | COY y SJA: el catálogo del SIMAT dice «Finalizó operación en 2017» (`data/reference/cat_estacion_simat.csv`) y no tienen ningún dato en 2020–2026. SFE: deja de reportar en 2023 y no está en la referencia de 2025; incluirla sería otra variante de la matriz (`docs/progreso.md`, verificación del 2026-10-12) | Sin datos en el periodo, o fuera de la referencia |
 | Evaluadas | 31 objetivos: 28 principales y 3 de baja representatividad (TLI, INN, AJM), que se reportan aparte | Mínimo por etapa: 2 000 h y 6 meses con dato |
 | Solo contexto | HGM (0 h en la etapa de validación, 2022) y XAL (0 h en 2020–2022; canal inactivo, valor 0 y máscara 0) | No hay con qué validarlas |
