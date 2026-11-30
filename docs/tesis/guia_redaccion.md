@@ -32,6 +32,7 @@ Se trabaja **párrafo por párrafo** (acordado el 2026-11-27, a pedido del tesis
    - **Tabla por párrafo**, con las columnas: **Párrafo** (qué responde) · **Qué escribir** (datos concretos) · **Por qué** (qué gana el lector o qué exige el rigor) · **Apoyo** (fuente en el repo o cita) · **Pista** (cómo abrir, orden, trampa que evitar).
    - **Tabla de marcas**: [abreviatura], [cursiva] y [cita], con qué poner y su apoyo.
    - **Qué no va** en una línea (lo que pertenece a otra sección).
+   - **Plan oración por oración** (pedido del tesista, 2026-11-30, desde 4.4): para cada párrafo, una tabla con una fila por oración: **qué dice** (en palabras simples y con el dato exacto) y **cómo empezar** (las primeras palabras, no la oración completa). Los términos técnicos se explican en una línea. El tesista redacta cada oración con sus palabras.
 2. **Borrador del tesista**, aunque sea en viñetas.
 3. **Revisión, ronda 1:** veredicto (si el párrafo contesta su pregunta) y la lista de **Errores**, cada uno con: lo que escribió (cita literal), qué está mal y por qué (regla), el dato correcto con su fuente en el repo, un **ejemplo análogo** (✗/✓ con otro contenido y la misma estructura, para que se vea la forma sin darle su oración) y qué le toca escribir. **Sin redactar su corrección.** Aparte, **Estilo** (opcional, con la regla explicada).
 4. **Ronda 2:** el tesista corrige. Lo que siga mal se da ahora con el cambio exacto.
