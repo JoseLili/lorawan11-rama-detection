@@ -11,10 +11,13 @@
 %   calibracion 2023 sin anomalias (p99): rev22 sec. 1
 %   banco ene 2024 - jul 2026, 30 calendarios: rev23.py; rev24
 %   despliegue 2026-08-01 a 2026-09-30, 10 calendarios, historia ene-jul 2026: rev22 sec. 5
+% Decisiones con datos posteriores a 2023 (docs/bitacora_decisiones.md, 2026-11-07 y 2026-11-08):
+%   adopcion de Ens-Vb-R en el examen de despliegue (rev22; desempate con Vb-M1 no registrado);
+%   adopcion del filtro (Ens-Vb-X) con las pruebas T1 y T2 en el banco (rev24).
 \begin{table}[htbp]
   \centering
-  \caption[Protocolo temporal]{Uso de cada periodo de datos. Ninguna decisión sobre
-  el detector se tomó con datos posteriores a 2023.}
+  \caption[Protocolo temporal]{Uso de cada periodo de datos. Los pesos, la época de
+  parada, $\tau$ y el umbral se fijaron solo con datos de 2020 a 2023.}
   \label{tab:protocolo}
   \small
   \renewcommand{\arraystretch}{1.15}
@@ -30,9 +33,9 @@
     \addlinespace
     2023 & Calibración & Ninguna & Cálculo del umbral de alarma (sección~\ref{sec:metricas}) \\
     \midrule
-    Ene. 2024--jul. 2026 & Banco de pruebas & 30 calendarios, 10 por periodo (escenarios 1~a~4) & Evaluación principal \\
+    Ene. 2024--jul. 2026 & Banco de pruebas & 30 calendarios, 10 por periodo (escenarios 1~a~4) & Evaluación principal; prueba registrada para adoptar el filtro de vecinas (sección~\ref{sec:arquitectura}) \\
     \addlinespace
-    Ago.--sep. 2026 & Despliegue & 10 calendarios & Evaluación descriptiva de uso único; enero a julio de 2026 solo como historia \\
+    Ago.--sep. 2026 & Despliegue & 10 calendarios & Examen registrado de uso único: adopción de la referencia vecinal (sección~\ref{sec:escalera}); enero a julio de 2026 solo como historia \\
     \bottomrule
   \end{tabularx}
 \end{table}

@@ -167,7 +167,9 @@ No verificado todavía: ecuación (4.4) contra el código del sesgo sostenido.
 - P1 (división temporal): cerrado en la ronda 2. La figura se cambió por `tablas/protocolo.tex` (`tab:protocolo`), a pedido del tesista.
 - P2 (entrenamiento y elección del diseño): texto corregido entregado a pedido del tesista. **Corrección:** los 20 calendarios de entrenamiento tienen cada uno su p sorteada entre 0.10 y 0.30 % (0.137–0.299 %, `results/anomalias_red_v1/resumen_planes.csv`), no p = 0.15 %, como se dijo por error en la ficha.
 - P3 (umbral y banco): texto corregido entregado a pedido del tesista. Declara que el banco motivó el filtro de vecinas, pero que τ se eligió con 2022 (remite a 5.10, `sec:validez`).
-- P4–P5: pendientes.
+- **Corrección del 2026-11-30 (error del asistente):** el texto de P1 y el pie de la tabla decían «Ninguna decisión sobre el detector se tomó con datos posteriores a 2023». Es falso. La adopción de Ens-Vb-R se decidió en el examen de despliegue (rev22; el desempate con Vb-M1 no estaba registrado) y la del filtro, con las pruebas T1 y T2 en el banco (rev24) (`docs/bitacora_decisiones.md`). Lo correcto: los pesos, la época, τ y el umbral se fijaron solo con 2020–2023; las adopciones entre versiones congeladas usaron pruebas registradas sobre datos posteriores. La tabla ya está corregida; P1 y P3 llevan cambios exactos.
+- P4 se divide en dos: P4a, despliegue (decisivo para Ens-Vb-R; descriptivo para NERAD), y P4b, años adicionales. Pregunta abierta: la adopción del 2026-11-07 se decidió con datos de SINAICA. Hay que saber si el recálculo con el zip de noviembre la confirma.
+- P5: pendiente.
 
 ## 7. Pendientes abiertos
 
