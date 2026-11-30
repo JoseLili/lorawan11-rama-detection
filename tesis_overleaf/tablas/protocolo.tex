@@ -1,0 +1,38 @@
+% tablas/protocolo.tex -- Tabla del protocolo temporal (seccion 4.4).
+% Se pega en el capitulo 4 despues del primer parrafo de 4.4 (o se usa \input{tablas/protocolo}).
+% Usa booktabs y tabularx (cargados en el preambulo) y la columna L definida ahi.
+% Contenido verificado contra el repo el 2026-11-30:
+%   ajuste inicial 2020-2021, 20 calendarios con delta = 50 %, 1 357 800 ventanas:
+%     docs/registro_previo_LB1_reentrenamiento_Vb.md
+%   validacion 2022, calendarios 01-10; eleccion de E, del diseno y de tau:
+%     docs/registro_previo_rev22_mas_anios.md sec. 4; docs/registro_previo_rev24_exclusion_vecinas.md
+%   ajuste definitivo 2020-2022 con la E elegida, 2 036 700 ventanas:
+%     docs/resultados_examen_final_2017_2019.md (controles)
+%   calibracion 2023 sin anomalias (p99): rev22 sec. 1
+%   banco ene 2024 - jul 2026, 30 calendarios: rev23.py; rev24
+%   despliegue 2026-08-01 a 2026-09-30, 10 calendarios, historia ene-jul 2026: rev22 sec. 5
+\begin{table}[htbp]
+  \centering
+  \caption[Protocolo temporal]{Uso de cada periodo de datos. Ninguna decisión sobre
+  el detector se tomó con datos posteriores a 2023.}
+  \label{tab:protocolo}
+  \small
+  \renewcommand{\arraystretch}{1.15}
+  \begin{tabularx}{\linewidth}{@{}l l L L@{}}
+    \toprule
+    Periodo & Etapa & Anomalías inyectadas & Uso \\
+    \midrule
+    2020--2021 & Ajuste inicial & 20 calendarios, $\delta = 50$\,\% & Entrenamiento de los modelos de selección \\
+    \addlinespace
+    2022 & Validación & 10 calendarios (escenarios 1 a 3) & Elección de la época de parada, del diseño (sección~\ref{sec:escalera}) y de $\tau$ (sección~\ref{sec:arquitectura}) \\
+    \addlinespace
+    2020--2022 & Ajuste definitivo & Los 20 calendarios del ajuste inicial & Reentrenamiento de los modelos finales con la época elegida \\
+    \addlinespace
+    2023 & Calibración & Ninguna & Cálculo del umbral de alarma (sección~\ref{sec:metricas}) \\
+    \midrule
+    Ene. 2024--jul. 2026 & Banco de pruebas & 30 calendarios, 10 por periodo (escenarios 1 a 4) & Evaluación principal \\
+    \addlinespace
+    Ago.--sep. 2026 & Despliegue & 10 calendarios & Evaluación descriptiva de uso único; enero a julio de 2026 solo como historia \\
+    \bottomrule
+  \end{tabularx}
+\end{table}
