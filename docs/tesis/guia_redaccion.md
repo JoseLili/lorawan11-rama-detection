@@ -44,32 +44,42 @@ La redacción es del tesista (véase «Uso de herramientas de IA» en el README)
 
 ## 3. Plan por fases
 
+**Estructura vigente desde el 2026-11-30** (PDF `TesisJLili-4`, decisión del tesista): 5 capítulos.
+
+| Cap. | Contenido |
+|---|---|
+| 1. Introducción | Problema, hipótesis, objetivos, metodología, contribución, contenido |
+| 2. Sustento teórico | 2.1–2.3 escritas; 2.4–2.9 pendientes |
+| 3. Estado del arte | Antes «Trabajos relacionados»; 3.1–3.5 |
+| 4. Propuesta | 4.1 Etapa 1 (método: 4.1.1–4.1.4); 4.2 Datos de la RAMA; 4.3 Escenarios de anomalía; 4.4 Protocolo temporal y registro previo; 4.5 Diseño incremental; 4.6 Arquitectura de NERAD; 4.7 Comparador: PARAAD-SA; 4.8 Métricas |
+| 5. Resultados | 5.1 Etapa 1 (+ 5.1.1 De la etapa 1 a la etapa 2); 5.2 Elección del diseño (2022); 5.3 Punto de operación; 5.4 Una estación con anomalía; 5.5 Despliegue; 5.6 Anomalía simultánea en estaciones vecinas; 5.7 Sesgo sostenido; 5.8 Resultados negativos; 5.9 TINTO; 5.10 Amenazas a la validez |
+| 6. Conclusiones | **No aparece en el PDF del 2026-11-30.** Pendiente confirmar con el tesista (§7) |
+
 | Fase | Qué | Estado |
 |---|---|---|
 | 0 | Contrato: hipótesis, objetivo general, objetivos específicos y mapa | **Cerrada** (falta que el tutor valide los específicos) |
-| 1 | Revisar las secciones 2.1–2.3 ya escritas | **Cerrada**; en la revisión del 2026-11-27 aparecieron correcciones pendientes (§7) |
-| 2 | Cap. 5: NERAD, datos y método | **En curso: sección 5.1** |
-| 3 | Cap. 4: Etapa 1, *bit flipping* | Pendiente |
-| 4 | Cap. 6: resultados | Pendiente |
-| 5 | Resto del cap. 2 y cap. 3 (trabajos relacionados) | Pendiente |
-| 6 | Cap. 7, cap. 1 completo, Resumen y Abstract | Pendiente |
+| 1 | Revisar las secciones 2.1–2.3 ya escritas | **Cerrada**; quedan correcciones pendientes (§7) |
+| 2 | Cap. 4, NERAD: 4.2–4.8 | **En curso:** 4.2 y 4.3 con borrador completo y ronda 1 entregada (2026-11-30) |
+| 3 | Etapa 1: 4.1 (método) y 5.1 (resultados) | Pendiente |
+| 4 | Cap. 5: resultados 5.2–5.10 | Pendiente (la figura 5.1 ya existe) |
+| 5 | Resto del cap. 2 y cap. 3 (estado del arte) | Pendiente |
+| 6 | Conclusiones, cap. 1 completo, Resumen y Abstract | Pendiente |
 | 7 | Revisión global: páginas, términos, números y bibliografía | Pendiente |
 
-Revisiones con el tutor: al cerrar la fase 0, después de los caps. 4 y 5, después del cap. 6 y al final.
+Revisiones con el tutor: al cerrar la fase 0, después del cap. 4, después del cap. 5 y al final.
 
 ### Presupuesto de páginas
 
-| Capítulo | Págs. |
-|---|---:|
-| 1. Introducción | 7 |
-| 2. Sustento teórico | 14 |
-| 3. Trabajos relacionados | 6 |
-| 4. Etapa 1: *bit flipping* | 9 |
-| 5. NERAD: datos y método | 14 |
-| 6. Resultados y discusión | 14 |
-| 7. Conclusiones | 4 |
-| Referencias y apéndices | 8 |
-| **Total** | **76** |
+| Capítulo | Págs. | Usadas (2026-11-30) |
+|---|---:|---|
+| 1. Introducción | 7 | ≈ 5 (versión anterior, por reescribir) |
+| 2. Sustento teórico | 14 | ≈ 2.5 |
+| 3. Estado del arte | 6 | 0 |
+| 4. Propuesta (4.1: 5; 4.2–4.8: 14) | 19 | 4.2 ≈ 2.5 + figura; 4.3 ≈ 3.5 con tabla. Quedan ≈ 7 para 4.4–4.8 |
+| 5. Resultados (5.1: 4; 5.2–5.10: 14) | 18 | figura 5.1 |
+| 6. Conclusiones | 4 | 0 |
+| Referencias y apéndices | 8 | 1 |
+| **Total** | **76** | |
 
 ## 4. Texto ya acordado (cap. 1)
 
@@ -90,18 +100,18 @@ Revisiones con el tutor: al cerrar la fase 0, después de los caps. 4 y 5, despu
 
 | Objetivo | Se cumple en | Se responde en |
 |---|---|---|
-| Hipótesis | OE3 (con y sin vecinas) y OE4 | Cap. 7, respuesta a la hipótesis |
-| OE1 *bit flipping* | Cap. 4 | Cap. 7 |
-| OE2 Diseño | Cap. 5, Arquitectura | Cap. 7 |
-| OE3 Aporte de las vecinas | Cap. 6, Elección del diseño (2022) | Cap. 7 |
-| OE4 Estado del arte | Cap. 6, Una estación y Despliegue | Cap. 7 |
-| OE5 Dónde falla | Cap. 6, Coordinado y Sesgo | Cap. 7 |
+| Hipótesis | OE3 (con y sin vecinas) y OE4 | Conclusiones, respuesta a la hipótesis |
+| OE1 *bit flipping* | 4.1 (método) y 5.1 (resultados) | Conclusiones |
+| OE2 Diseño | 4.6 Arquitectura de NERAD | Conclusiones |
+| OE3 Aporte de las vecinas | 5.2 Elección del diseño (2022) | Conclusiones |
+| OE4 Estado del arte | 5.4 Una estación y 5.5 Despliegue | Conclusiones |
+| OE5 Dónde falla | 5.6 Simultánea en vecinas y 5.7 Sesgo sostenido | Conclusiones |
 
 **Términos que se definen después:**
 - Falsa alarma = falso positivo en una estación-día (cap. 2). La hipótesis dice «falsos positivos» y el objetivo dice «falsas alarmas»; el texto acordado no se cambia, se aclara con esta definición.
 - *Recall* (cap. 2).
-- Estación vecina: las 4 más cercanas (cap. 5).
-- La hipótesis habla de «alto grado de confiabilidad». En el cap. 5 se dice cómo se mide (*recall* con umbral p99 y días de falsa alarma al año por estación), y se declara que ese criterio se fijó después de ver los resultados.
+- Estación vecina: las 4 más cercanas (definida en 4.2).
+- La hipótesis habla de «alto grado de confiabilidad». En 4.8 se dice cómo se mide (*recall* con umbral p99 y días de falsa alarma al año por estación), y se declara que ese criterio se fijó después de ver los resultados.
 
 **Pendiente del resto del cap. 1:** las secciones Definición del problema, Metodología, Contribución y Descripción del contenido son del enfoque anterior y están marcadas con `% REVISAR`. Se reescriben en la fase 6.
 
@@ -118,14 +128,14 @@ Revisiones con el tutor: al cerrar la fase 0, después de los caps. 4 y 5, despu
   - `hyndman2021fpp3` (series temporales; OTexts)
   - `chandola2009anomaly` (definición de anomalía)
 
-## 6. Sección en curso: 5.1 Datos de la RAMA (≈ 2 págs.)
+## 6. Ficha de 4.2 Datos de la RAMA (antes 5.1; ≈ 2 págs.)
 
 **Debe contestar:** ¿de dónde vienen los datos?, ¿qué periodo y qué estaciones?, ¿qué se hizo con los faltantes?, ¿qué es una estación vecina? y ¿cuál es la unidad de análisis?
 
 | Tema | Dato (del repo) | Por qué |
 |---|---|---|
 | Fuente | Ozono horario (ppb) de la RAMA, publicado por el SIMAT en archivos anuales | Red real con datos públicos |
-| Periodo | Matriz horaria del 2020-01-01 al 2026-07-31, con los datos validados del SIMAT (`20RAMA.zip` … `26RAMA.zip`, SHA-256 en `docs/checksums_2020_2026.txt`). NERAD (Ens-Vb-R + filtro) se entrenó solo con 2020–2022; los años 2012–2019 solo entran en variantes y exámenes complementarios (`docs/resultados_rev22_seleccion_2022.md`) | Los periodos de cada etapa van en 5.3 |
+| Periodo | Matriz horaria del 2020-01-01 al 2026-07-31, con los datos validados del SIMAT (`20RAMA.zip` … `26RAMA.zip`, SHA-256 en `docs/checksums_2020_2026.txt`). NERAD (Ens-Vb-R + filtro) se entrenó solo con 2020–2022; los años 2012–2019 solo entran en variantes y exámenes complementarios (`docs/resultados_rev22_seleccion_2022.md`) | Los periodos de cada etapa van en 4.4 |
 | Despliegue | **Corrección del 2026-11-27:** ago–sep 2026 **no** usa datos validados del SIMAT, sino datos **crudos de SINAICA (INECC)**, porque el SIMAT no había publicado el zip. Correspondencia comprobada en jun–jul 2026 contra el zip validado: 29 de 33 estaciones (faltan AJU, INN, MON y MPA), hora desplazada −1 h, correlación 0.9997, 73.9 % de lecturas idénticas, diferencia máxima 7 ppb (`docs/registro_previo_rev22_mas_anios.md`, addendum §8) | Declarar la fuente es parte del rigor; es una amenaza a la validez del despliegue |
 | Columnas | 33 estaciones, de ACO a XAL. La «referencia de 2025» es la matriz de 8760 h × 33 estaciones de la etapa 1, armada con las estaciones que reportaron ozono en 2025 (`docs/protocolo_lstm_v4_multianual.md` §3.1; `docs/progreso.md`, J1). Los archivos 2020–2026 tienen 36 columnas de ozono | Ver el motivo de las exclusiones abajo |
 | Exclusiones | COY y SJA: el catálogo del SIMAT dice «Finalizó operación en 2017» (`data/reference/cat_estacion_simat.csv`) y no tienen ningún dato en 2020–2026. SFE: deja de reportar en 2023 y no está en la referencia de 2025; incluirla sería otra variante de la matriz (`docs/progreso.md`, verificación del 2026-10-12) | Sin datos en el periodo, o fuera de la referencia |
@@ -139,22 +149,37 @@ Fuentes en el repo: `docs/protocolo_anomalias_red_v1.md` (§3 y revisión 8) y `
 
 **Nota sobre la verificación de SFE:** la matriz horaria (`data/processed/o3_2020_2026_ancho.parquet`) no está versionada, así que el año en que SFE deja de reportar se tomó de `docs/progreso.md` y no se volvió a calcular el 2026-11-27. Antes de escribir el año en la tesis, confirmarlo con la matriz o con los archivos anuales del SIMAT.
 
-### Avance de 5.1 por párrafo
+### Estado de 4.2 y 4.3 (2026-11-30)
 
-| Párrafo | Pregunta | Estado |
-|---|---|---|
-| P1 | ¿De dónde vienen los datos? | Revisado (2026-11-27). Pendientes: versión final del tesista; agregar `simat_rama_bd` al `.bib`; confirmar en el portal del SIMAT si `26RAMA.zip` trae datos validados hasta julio de 2026 |
-| P2 | ¿Qué estaciones? | Ficha entregada; falta el borrador |
-| P3 | ¿Qué se hizo con los faltantes? | Pendiente |
-| P4 | ¿Qué es una estación vecina? | Pendiente |
-| P5 | ¿Cuál es la unidad de análisis? | Pendiente |
-| P6 | ¿De dónde vienen los datos del despliegue? (SINAICA) | Pendiente |
+Los dos tienen borrador completo del tesista (PDF `TesisJLili-4`). Ronda 1 entregada; los errores están en §7. Verificado contra el repo:
+- 36 estaciones en el archivo de 2025 y 33 columnas; 24.3 % y 30.6 % de faltantes en 2025 (`docs/progreso.md`).
+- Criterio de 2000 h y 6 meses por etapa; TLI, INN y AJM; HGM y XAL.
+- Fórmula de haversine, R = 6371 km, empates por clave (`src/detect/vecinas.py`).
+- k = 4 elegido en 21 de 31 estaciones (`docs/protocolo_vecinas_cercanas_v1.md`).
+- Distancia a las 4 vecinas, recalculada con el catálogo: mediana 8.70 km y máxima 21.78 km entre las 32 columnas activas; mediana 8.78 km entre las 31 evaluadas.
+- p entre 0.10 y 0.30 %, semilla maestra 42, prevalencia de 0.77 % (`docs/protocolo_anomalias_red_v1.md`; `docs/comparador_stc_raad.md`).
+- Cambio medio real de 9.3, 17.6 y 32 ppb (revisión 21).
+- 240 episodios de sesgo sostenido (99, 90 y 51) y separación de 60 días (`docs/registro_previo_rev23b_ataque_lento.md`).
+- Ablación de PARAAD-SA en el artículo original: precisión de 0.84 a 0.70 (`docs/inicio_paraad.md`).
+
+No verificado todavía: ecuación (4.4) contra el código del sesgo sostenido.
 
 ## 7. Pendientes abiertos
 
 **Tesista**
 
-1. Redactar 5.1 (4–5 párrafos).
+1. Ronda 2 de 4.2 y 4.3 (errores de la ronda 1 del 2026-11-30):
+   - **Despliegue:** el texto dice que ago–sep 2026 usó una versión de `26RAMA.zip` publicada en noviembre de 2026. En el repo no hay registro de ese zip ni del recálculo; lo registrado es SINAICA crudo. O se sube la evidencia (SHA-256 del zip y resultados recalculados) o se corrige el texto. Además, hay texto pegado: «2026utilizóe usó».
+   - «*parts per bicomoion*» → *parts per billion*.
+   - La cita [5] (`akyildiz2002wsn`) aparece en la ablación de PARAAD-SA (4.2) y en la forma de sesgo de PARAAD-SA (4.3). La fuente correcta es Allka et al. (2024), `allka2024paraad` en `docs/referencias.bib`, que falta en el `.bib` de la tesis. También hay que distinguir el PARAAD-SA del artículo de la reimplementación en la RAMA, y PARAAD-SA se usa antes de definirse (4.7).
+   - «validació4022» → «validación de 2022».
+   - Plural: «estación-días» → «estaciones-día» (4.2, 4.3 y el pie de la figura 5.1). «horas-estación» ya está bien.
+   - Falta decir que el criterio de elegibilidad se fijó antes de entrenar.
+   - La mediana de 8.7 km corresponde a las 32 columnas activas; decir sobre qué conjunto se calcula.
+   - «se reporta cuántas fueron»: falta decir dónde (`\ref`) o el número.
+   - «no se usaron correlaciones en datos de 2023 a 2026»: es ambiguo, porque sugiere que sí se usaron con otros años.
+   - «canal inactivo» se usa sin definir.
+   - *haversine* en cursiva, o «fórmula del semiverseno».
 2. Decidir si las siglas van en redonda (RAE, recomendado; véase §9) o en cursiva (como en el borrador). Debe ser igual en toda la tesis.
 3. Correcciones de la fase 1 (revisión del 2026-11-27, `capitulos/02_marco_teorico.tex`):
    - Quitar el espacio antes de `~\cite` en 4 lugares («sensores ~\cite», «medición ~\cite», «entorno ~\cite», «causa ~\cite»): el espacio y la tilde juntos dejan un hueco doble.
@@ -162,6 +187,9 @@ Fuentes en el repo: `docs/protocolo_anomalias_red_v1.md` (§3 y revisión 8) y `
    - `akyildiz2002wsn` está al final de la definición de «estación», que el artículo no contiene (es una revisión de redes de sensores inalámbricas). La cita va en la primera oración de 2.1.1; la definición de «estación» es una convención de esta tesis y no lleva cita.
    - 2.2, último párrafo: la relación entre las mediciones de estaciones cercanas es la base de la hipótesis y no tiene cita. [cita: falta buscarla, p. ej. la primera ley de Tobler o un trabajo de control de calidad espacial como `lussana2010sct`, ya en `docs/referencias.bib`; se cita solo si se lee].
 4. Figura `figuras/recall_banco_p99.tex` y su pie: *Recall* en cursiva, en el rótulo del eje y en el pie; «1\,777 estación-días» → «1\,777 estaciones-día» (en los compuestos de dos sustantivos solo se pluraliza el primero, como en «horas-hombre»). Las cifras sí coinciden con `results/linea_base/rev24/metricas_banco.csv` (verificado el 2026-11-27; tp + fn = 1 777).
+
+- **Conclusiones:** el capítulo no aparece en el índice del PDF del 2026-11-30. Confirmar si se omitió o si se fusionó con otro capítulo.
+- Maquetación (cuando 5.4 tenga texto): la figura 5.1 sale antes del título del cap. 5, queda una página en blanco (26) y el título de 5.4 choca con el pie de página.
 
 **Tutor**
 
@@ -187,11 +215,11 @@ Fuentes en el repo: `docs/protocolo_anomalias_red_v1.md` (§3 y revisión 8) y `
 7. Siglas completas la primera vez, y en la lista de abreviaturas.
 8. Método y resultados en pasado; lo que sigue siendo cierto, en presente.
 9. Toda figura o tabla se cita en el texto antes de aparecer, y el texto dice qué hay que ver en ella.
-10. Cada objetivo del cap. 1 tiene su respuesta en el cap. 7.
+10. Cada objetivo del cap. 1 tiene su respuesta en las Conclusiones.
 
 ### Orden de escritura
 
-Fase 0 → 2.1–2.3 → cap. 5 → cap. 4 → cap. 6 → resto del cap. 2 → cap. 3 → cap. 7 → cap. 1 completo → Resumen.
+Fase 0 → 2.1–2.3 → 4.2–4.8 → 4.1 y 5.1 → 5.2–5.10 → resto del cap. 2 → cap. 3 → Conclusiones → cap. 1 completo → Resumen.
 
 ## 9. Cursivas, siglas y citas: cuándo
 
