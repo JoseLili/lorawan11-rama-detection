@@ -27,14 +27,11 @@ Se actualiza al cerrar cada sección. Última actualización: 2026-11-27.
 
 Se trabaja **párrafo por párrafo** (acordado el 2026-11-27, a pedido del tesista: escribir él mismo y no recibir el texto resuelto).
 
-1. **Ficha del párrafo**, antes de que el tesista escriba. Siempre con estos campos:
-   - **Qué responde:** la pregunta del lector que contesta el párrafo (una sola).
-   - **Qué contiene:** los datos que deben aparecer, cada uno con su fuente en el repo.
-   - **Qué no va:** lo que pertenece a otro párrafo o sección, para no adelantarlo.
-   - **Dónde va:** qué párrafo le precede y cuál le sigue, y con qué se conecta.
-   - **Cómo:** la idea de la primera oración (sin redactarla), el orden de los datos, la extensión (oraciones o líneas) y el tiempo verbal.
-   - **Marcas previstas:** [abreviatura], [cursiva] y [cita] que va a necesitar.
-   - **Trampas:** los errores que es fácil cometer en ese párrafo.
+1. **Ficha de la sección**, antes de que el tesista escriba. Formato concisa, en tablas (pedido del tesista, 2026-11-30):
+   - Una línea de encabezado: la pregunta que contesta la sección, su extensión y la figura o tabla que lleva.
+   - **Tabla por párrafo**, con las columnas: **Párrafo** (qué responde) · **Qué escribir** (datos concretos) · **Por qué** (qué gana el lector o qué exige el rigor) · **Apoyo** (fuente en el repo o cita) · **Pista** (cómo abrir, orden, trampa que evitar).
+   - **Tabla de marcas**: [abreviatura], [cursiva] y [cita], con qué poner y su apoyo.
+   - **Qué no va** en una línea (lo que pertenece a otra sección).
 2. **Borrador del tesista**, aunque sea en viñetas.
 3. **Revisión, ronda 1:** veredicto (si el párrafo contesta su pregunta) y la lista de **Errores**, cada uno con: lo que escribió (cita literal), qué está mal y por qué (regla), el dato correcto con su fuente en el repo, un **ejemplo análogo** (✗/✓ con otro contenido y la misma estructura, para que se vea la forma sin darle su oración) y qué le toca escribir. **Sin redactar su corrección.** Aparte, **Estilo** (opcional, con la regla explicada).
 4. **Ronda 2:** el tesista corrige. Lo que siga mal se da ahora con el cambio exacto.
