@@ -27,7 +27,7 @@ Se actualiza al cerrar cada sección. Última actualización: 2026-11-27.
 
 Se trabaja **párrafo por párrafo** (acordado el 2026-11-27, a pedido del tesista: escribir él mismo y no recibir el texto resuelto).
 
-1. **Ficha de la sección**, antes de que el tesista escriba. Formato concisa, en tablas (pedido del tesista, 2026-11-30):
+1. **Ficha de la sección**, antes de que el tesista escriba. Formato conciso, en tablas (pedido del tesista, 2026-11-30):
    - Una línea de encabezado: la pregunta que contesta la sección, su extensión y la figura o tabla que lleva.
    - **Tabla por párrafo**, con las columnas: **Párrafo** (qué responde) · **Qué escribir** (datos concretos) · **Por qué** (qué gana el lector o qué exige el rigor) · **Apoyo** (fuente en el repo o cita) · **Pista** (cómo abrir, orden, trampa que evitar).
    - **Tabla de marcas**: [abreviatura], [cursiva] y [cita], con qué poner y su apoyo.
