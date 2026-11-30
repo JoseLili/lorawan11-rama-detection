@@ -162,6 +162,12 @@ Los dos tienen borrador completo del tesista (PDF `TesisJLili-4`). Ronda 1 entre
 
 No verificado todavía: ecuación (4.4) contra el código del sesgo sostenido.
 
+### Estado de 4.4 (2026-11-30)
+
+- P1 (división temporal): cerrado en la ronda 2. La figura se cambió por `tablas/protocolo.tex` (`tab:protocolo`), a pedido del tesista.
+- P2 (entrenamiento y elección del diseño): texto corregido entregado a pedido del tesista. **Corrección:** los 20 calendarios de entrenamiento tienen cada uno su p sorteada entre 0.10 y 0.30 % (0.137–0.299 %, `results/anomalias_red_v1/resumen_planes.csv`), no p = 0.15 %, como se dijo por error en la ficha.
+- P3–P5: pendientes.
+
 ## 7. Pendientes abiertos
 
 **Tesista**
