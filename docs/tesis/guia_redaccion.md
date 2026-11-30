@@ -53,7 +53,7 @@ La redacción es del tesista (véase «Uso de herramientas de IA» en el README)
 | 3. Estado del arte | Antes «Trabajos relacionados»; 3.1–3.5 |
 | 4. Propuesta | 4.1 Etapa 1 (método: 4.1.1–4.1.4); 4.2 Datos de la RAMA; 4.3 Escenarios de anomalía; 4.4 Protocolo temporal y registro previo; 4.5 Diseño incremental; 4.6 Arquitectura de NERAD; 4.7 Comparador: PARAAD-SA; 4.8 Métricas |
 | 5. Resultados | 5.1 Etapa 1 (+ 5.1.1 De la etapa 1 a la etapa 2); 5.2 Elección del diseño (2022); 5.3 Punto de operación; 5.4 Una estación con anomalía; 5.5 Despliegue; 5.6 Anomalía simultánea en estaciones vecinas; 5.7 Sesgo sostenido; 5.8 Resultados negativos; 5.9 TINTO; 5.10 Amenazas a la validez |
-| 6. Conclusiones | **No aparece en el PDF del 2026-11-30.** Pendiente confirmar con el tesista (§7) |
+| 6. Conclusiones | No aparece en el PDF del 2026-11-30; el tesista confirmó que se agrega como cap. 6 |
 
 | Fase | Qué | Estado |
 |---|---|---|
@@ -169,7 +169,7 @@ No verificado todavía: ecuación (4.4) contra el código del sesgo sostenido.
 **Tesista**
 
 1. Ronda 2 de 4.2 y 4.3 (errores de la ronda 1 del 2026-11-30):
-   - **Despliegue:** el texto dice que ago–sep 2026 usó una versión de `26RAMA.zip` publicada en noviembre de 2026. En el repo no hay registro de ese zip ni del recálculo; lo registrado es SINAICA crudo. O se sube la evidencia (SHA-256 del zip y resultados recalculados) o se corrige el texto. Además, hay texto pegado: «2026utilizóe usó».
+   - **Despliegue:** el tesista confirmó (2026-11-30) que usó un `26RAMA.zip` nuevo, publicado en noviembre de 2026. **Falta subir al repo** el SHA-256 del zip (`docs/checksums_*`), el fin de la ventana y los resultados recalculados; hasta entonces, `docs/resultados_rev22_examen_despliegue_2026.md`, `docs/resultados_rev24_exclusion_vecinas.md`, el README y `presentacion/figuras/protocolo.tex` siguen diciendo SINAICA, y las cifras de 5.5 no se pueden verificar. Además, hay texto pegado: «2026utilizóe usó».
    - «*parts per bicomoion*» → *parts per billion*.
    - La cita [5] (`akyildiz2002wsn`) aparece en la ablación de PARAAD-SA (4.2) y en la forma de sesgo de PARAAD-SA (4.3). La fuente correcta es Allka et al. (2024), `allka2024paraad` en `docs/referencias.bib`, que falta en el `.bib` de la tesis. También hay que distinguir el PARAAD-SA del artículo de la reimplementación en la RAMA, y PARAAD-SA se usa antes de definirse (4.7).
    - «validació4022» → «validación de 2022».
@@ -180,7 +180,7 @@ No verificado todavía: ecuación (4.4) contra el código del sesgo sostenido.
    - «no se usaron correlaciones en datos de 2023 a 2026»: es ambiguo, porque sugiere que sí se usaron con otros años.
    - «canal inactivo» se usa sin definir.
    - *haversine* en cursiva, o «fórmula del semiverseno».
-2. Decidir si las siglas van en redonda (RAE, recomendado; véase §9) o en cursiva (como en el borrador). Debe ser igual en toda la tesis.
+2. **Decidido el 2026-11-30: siglas en redonda en toda la tesis** (§9.2). Falta aplicarlo en el cap. 1 (*IoT*, *LPWAN*, *LoRa*, *LoRaWAN*, *ML* en cursiva) y en 2.1 (*LPWAN*).
 3. Correcciones de la fase 1 (revisión del 2026-11-27, `capitulos/02_marco_teorico.tex`):
    - Quitar el espacio antes de `~\cite` en 4 lugares («sensores ~\cite», «medición ~\cite», «entorno ~\cite», «causa ~\cite»): el espacio y la tilde juntos dejan un hueco doble.
    - LPWAN: falta la expansión en inglés (*Low-Power Wide-Area Network*) y la cita `raza2017lpwan`, que ya está en el `.bib` pero no se cita.
@@ -188,7 +188,7 @@ No verificado todavía: ecuación (4.4) contra el código del sesgo sostenido.
    - 2.2, último párrafo: la relación entre las mediciones de estaciones cercanas es la base de la hipótesis y no tiene cita. [cita: falta buscarla, p. ej. la primera ley de Tobler o un trabajo de control de calidad espacial como `lussana2010sct`, ya en `docs/referencias.bib`; se cita solo si se lee].
 4. Figura `figuras/recall_banco_p99.tex` y su pie: *Recall* en cursiva, en el rótulo del eje y en el pie; «1\,777 estación-días» → «1\,777 estaciones-día» (en los compuestos de dos sustantivos solo se pluraliza el primero, como en «horas-hombre»). Las cifras sí coinciden con `results/linea_base/rev24/metricas_banco.csv` (verificado el 2026-11-27; tp + fn = 1 777).
 
-- **Conclusiones:** el capítulo no aparece en el índice del PDF del 2026-11-30. Confirmar si se omitió o si se fusionó con otro capítulo.
+- **Conclusiones:** agregar `capitulos/06_conclusiones.tex` (confirmado el 2026-11-30).
 - Maquetación (cuando 5.4 tenga texto): la figura 5.1 sale antes del título del cap. 5, queda una página en blanco (26) y el título de 5.4 choca con el pie de página.
 
 - **`Referencias.bib`** (revisado el 2026-11-30):
