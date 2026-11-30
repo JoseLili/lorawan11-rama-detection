@@ -197,6 +197,8 @@ No verificado todavía: ecuación (4.4) contra el código del sesgo sostenido.
   - quitar `manualCNC` y `jha2021temperature`, que no tienen relación con la tesis ni aparecen en el repo;
   - Alizadeh y Bidgoly (2023): en `docs/referencias_literatura.md` figura como «texto por leer», pero el cap. 1 describe su contenido. Confirmar que se leyó (regla 5).
 
+- **Compilación (avisos del 2026-11-30, arreglos probados aquí):** quitar el `\begin{figure}` alrededor de la tabla del protocolo; `\chapter{Sustento teórico}` sin `\parbox` (quita el desborde del índice y los avisos de hyperref); `\noindent` antes de la tabla de abreviaturas; borrar el `simat_rama_bd` repetido; `month = {10}` en LoRaWAN; quitar `year` y `month` de la NOM-172. Los avisos de `inputenc` y `csquotes` vienen del preámbulo intocable y no afectan el PDF.
+
 **Tutor**
 
 5. Validar los 5 objetivos específicos y confirmar si las 80 páginas incluyen portada, índices y bibliografía.
