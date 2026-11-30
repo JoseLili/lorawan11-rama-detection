@@ -191,6 +191,14 @@ No verificado todavía: ecuación (4.4) contra el código del sesgo sostenido.
 - **Conclusiones:** el capítulo no aparece en el índice del PDF del 2026-11-30. Confirmar si se omitió o si se fusionó con otro capítulo.
 - Maquetación (cuando 5.4 tenga texto): la figura 5.1 sale antes del título del cap. 5, queda una página en blanco (26) y el título de 5.4 choca con el pie de página.
 
+- **`Referencias.bib`** (revisado el 2026-11-30):
+  - agregar `allka2024paraad` (DOI verificado en CrossRef el 2026-11-07, `docs/crossref_verificados_2026-11-07.csv`);
+  - `loraalliance2017lorawan11`: la URL no se imprime porque `howpublished` no existe en `@techreport`, y «Accessed: 2025» sale en inglés. Pasar a `url` + `urldate`;
+  - `nom172_semarnat_2024`: la URL sale dos veces (`note` y `url`) y apunta a la portada del DOF, no al documento;
+  - `simat_rama_bd`: fecha de consulta pendiente, con `urldate`;
+  - quitar `manualCNC` y `jha2021temperature`, que no tienen relación con la tesis ni aparecen en el repo;
+  - Alizadeh y Bidgoly (2023): en `docs/referencias_literatura.md` figura como «texto por leer», pero el cap. 1 describe su contenido. Confirmar que se leyó (regla 5).
+
 **Tutor**
 
 5. Validar los 5 objetivos específicos y confirmar si las 80 páginas incluyen portada, índices y bibliografía.
