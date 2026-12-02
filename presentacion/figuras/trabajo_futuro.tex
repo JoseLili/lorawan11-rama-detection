@@ -1,53 +1,48 @@
-% Lamina de trabajo futuro: linea de tiempo con el mismo estilo que la lamina 7
-% (figuras/protocolo.tex): tarjetas con franja de encabezado, punto sobre la linea y pastilla.
-% 4 etapas: lo hecho (azul noche) y lo que falta (naranja). Sin fechas: arriba de cada
-% tarjeta va Hecho / Ahora / Siguiente / Despues; si se fijan fechas, se cambian ahi.
-% Todo se coloca con coordenadas (x, y) en cm: x = numero de etapa * \paso.
-\begin{tikzpicture}[
-    font=\sffamily,
-    tarjeta/.style={draw=#1, fill=#1!6!white, line width=1pt, rounded corners=4pt,
-                    minimum width=2.9cm, minimum height=3.1cm},
-    pastilla/.style={fill=#1, rounded corners=3pt, text=white, align=center,
-                     font=\sffamily\scriptsize\bfseries, text width=2.5cm,
-                     minimum height=0.75cm, inner sep=2pt},
-    flecha/.style={-{Stealth[length=4pt]}, line width=1pt, tenue},
+% Lamina de trabajo futuro: cronograma por meses (dic 2026 - jun 2027).
+% Columna 0 = lo hecho hasta noviembre de 2026; columnas 1-7 = dic, ene, feb, mar, abr, may, jun.
+% Supuesto (cambiar si no coincide): 4.o semestre = febrero a junio de 2027.
+%   Estancia de investigacion: todo el 4.o semestre (feb-jun).
+%   Articulo: mediados y final del 4.o semestre (abr-jun).
+%   Tesis: escritura de diciembre a febrero como maximo (2026-12).
+%   TINTO: solo diciembre, como exploracion (gris: no se espera que sea el detector).
+% Colores: azul noche = hecho; naranja = lo que falta; gris = exploracion. Linea punteada = hoy.
+% Para mover una barra se cambian sus columnas de inicio y fin (0 a 8).
+\begin{tikzpicture}[font=\sffamily,
+    tarea/.style={font=\sffamily\small\bfseries, text=noche, anchor=west},
+    mes/.style={font=\sffamily\scriptsize\bfseries, text=texto},
   ]
-  \def\paso{3.4}   % distancia entre centros de tarjeta (cm): 2.9 de tarjeta + 0.5 de hueco
+  \def\izq{2.4}   % ancho de la columna de nombres (cm)
+  \def\col{1.4}   % ancho de cada mes (cm): 2.4 + 8 x 1.4 = 13.6 cm
+  \def\fila{0.8}  % alto de cada fila (cm)
 
-  % ---------------- Linea de tiempo ----------------
-  \draw[tenue!40, line width=2.5pt, line cap=round] (-1.3, 3.0) -- (3*\paso+1.3, 3.0);
+  % ---------------- Años y meses ----------------
+  \node[font=\sffamily\scriptsize, text=tenue] at (\izq+1.0*\col, 0.45) {2026};
+  \node[font=\sffamily\scriptsize, text=tenue] at (\izq+5.0*\col, 0.45) {2027};
+  \foreach \i/\m in {0/{hasta nov}, 1/dic, 2/ene, 3/feb, 4/mar, 5/abr, 6/may, 7/jun}
+    \node[mes] at (\izq+\i*\col+0.5*\col, 0) {\m};
+  \foreach \i in {0,...,8}
+    \draw[rejilla, line width=0.6pt] (\izq+\i*\col, -0.3) -- (\izq+\i*\col, -0.3-5*\fila);
 
-  % ---------------- Las 4 etapas ----------------
-  % \i = posicion, \c = color, \cuando, \etapa = encabezado, \centro = texto grande,
-  % \pie = texto de la pastilla
-  \foreach \i/\c/\cuando/\etapa/\centro/\pie in {
-      0/noche/{Hecho}/{NERAD}/{Banco y despliegue 2024--2026}/{Esta presentación},
-      1/acento/{Ahora}/{TINTO}/{Continuar los experimentos}/{Trabajo actual},
-      2/acento/{Siguiente}/{Tesis}/{Escritura del documento}/{Redacción},
-      3/acento/{Después}/{Artículo}/{Redacción y envío}/{Publicación}} {
-    \node[font=\sffamily\footnotesize\bfseries, text=\c] at (\i*\paso, 3.45) {\cuando};
-    \fill[fondo] (\i*\paso, 3.0) circle (0.2);
-    \fill[\c] (\i*\paso, 3.0) circle (0.13);
-    \node[tarjeta=\c] (t\i) at (\i*\paso, 0.9) {};
-    \fill[\c, rounded corners=4pt] (t\i.north west) rectangle ($(t\i.north east)+(0,-0.65)$);
-    \fill[\c] ($(t\i.north west)+(0,-0.35)$) rectangle ($(t\i.north east)+(0,-0.65)$);
-    \draw[\c, line width=1pt, rounded corners=4pt] (t\i.south west) rectangle (t\i.north east);
-    \node[font=\sffamily\scriptsize\bfseries, text=white] at ($(t\i.north)+(0,-0.325)$) {\etapa};
-    \node[font=\sffamily\small\bfseries, text=texto, text width=2.6cm, align=center]
-         at ($(t\i.center)+(0,0.2)$) {\centro};
-    \node[pastilla=\c] at ($(t\i.south)+(0,0.55)$) {\pie};
+  % ---------------- Hoy (antes de las barras, queda detras) ----------------
+  \draw[noche, densely dashed, line width=0.8pt]
+    (\izq+1.5*\col, -0.25) -- (\izq+1.5*\col, -0.35-5*\fila);
+  \node[font=\sffamily\scriptsize\bfseries, text=noche, anchor=north]
+    at (\izq+1.5*\col, -0.35-5*\fila) {hoy};
+
+  % ---------------- Filas: \k = fila, \t = tarea, inicio, fin, color (sin texto en las barras) ----------------
+  \foreach \k/\t/\a/\b/\c in {
+      0/NERAD/0/1/noche,
+      1/TINTO/1/2/tenue!70!white,
+      2/Tesis/1/4/acento,
+      3/Estancia/3/8/acento!70!white,
+      4/Artículo/5/8/acento} {
+    \node[tarea] at (0, -0.3-\k*\fila-0.5*\fila) {\t};
+    \fill[\c, rounded corners=3pt]
+      (\izq+\a*\col+0.06, -0.3-\k*\fila-0.1) rectangle (\izq+\b*\col-0.06, -0.3-\k*\fila-\fila+0.1);
   }
 
-  % Aro alrededor del punto de "Ahora": marca donde va el trabajo hoy
-  \draw[acento, line width=1pt] (1*\paso, 3.0) circle (0.26);
-
-  % ---------------- Flechas entre tarjetas ----------------
-  \foreach \i [evaluate=\i as \j using int(\i+1)] in {0,...,2}
-    \draw[flecha] (t\i.east) -- (t\j.west);
-
-  % ---------------- Etiquetas de grupo bajo las tarjetas ----------------
-  \draw[noche, line width=0.6pt] ($(t0.south west)+(0,-0.25)$) -- ($(t0.south east)+(0,-0.25)$);
-  \node[font=\sffamily\scriptsize\bfseries, text=noche, below] at ($(t0.south)+(0,-0.25)$) {HECHO};
-  \draw[acento, line width=0.6pt] ($(t1.south west)+(0,-0.25)$) -- ($(t3.south east)+(0,-0.25)$);
-  \node[font=\sffamily\scriptsize\bfseries, text=acento, below] at ($(t2.south)+(0,-0.25)$) {LO QUE FALTA};
+  % ---------------- 4.o semestre (llave bajo feb-jun) ----------------
+  \draw[acento, line width=0.6pt] (\izq+3*\col+0.06, -0.45-5*\fila) -- (\izq+8*\col-0.06, -0.45-5*\fila);
+  \node[font=\sffamily\scriptsize\bfseries, text=acento, below]
+    at (\izq+5.5*\col, -0.45-5*\fila) {4.º SEMESTRE};
 \end{tikzpicture}
